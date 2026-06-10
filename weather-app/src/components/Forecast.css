@@ -1,0 +1,88 @@
+.forecast-card {
+    width: 100%;
+    max-width: 380px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 14px 16px;
+}
+
+.forecast-section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 10px;
+}
+
+.forecast-empty {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 15px;
+    padding: 8px 0;
+}
+
+.forecast-rows {
+    display: flex;
+    flex-direction: column;
+}
+
+.forecast-row {
+    display: grid;
+    grid-template-columns: 56px 28px 28px 1fr 28px;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.forecast-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.forecast-row:first-child {
+    padding-top: 0;
+}
+
+.forecast-day {
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.forecast-emoji {
+    font-size: 20px;
+    text-align: center;
+}
+
+.forecast-low {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.55);
+    text-align: right;
+}
+
+.forecast-bar-track {
+    position: relative;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.forecast-bar-fill {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #7ec8e3, #f6c94e);
+}
+
+.forecast-high {
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    text-align: right;
+}

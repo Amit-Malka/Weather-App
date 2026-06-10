@@ -1,0 +1,107 @@
+.cw-wrapper {
+    width: 100%;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ── Hero ── */
+.cw-hero {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 16px 0 8px;
+}
+
+.cw-error {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    padding: 32px 0;
+}
+
+.cw-city {
+    font-size: 32px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: -0.4px;
+}
+
+.cw-temp {
+    font-size: 96px;
+    font-weight: 100;
+    color: #fff;
+    line-height: 1;
+    letter-spacing: -4px;
+    margin: 4px 0;
+}
+
+.cw-condition {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 400;
+}
+
+.cw-hl {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.75);
+    font-weight: 400;
+    letter-spacing: 0.2px;
+}
+
+.cw-unit-toggle {
+    margin-top: 12px;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    color: #fff;
+    font-size: 14px;
+    font-family: inherit;
+    padding: 5px 18px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.cw-unit-toggle:hover {
+    background: rgba(255, 255, 255, 0.28);
+}
+
+/* ── Detail grid ── */
+.cw-details {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.cw-detail-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.cw-detail-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.cw-detail-value {
+    font-size: 22px;
+    font-weight: 300;
+    color: #fff;
+}
